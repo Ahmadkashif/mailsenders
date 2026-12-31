@@ -1,0 +1,98 @@
+{
+ "first_run": {
+  "cases": 203,
+  "right": 201,
+  "right_with_text": 200,
+  "simple_right": 118
+ },
+ "now": {
+  "cases": 203,
+  "right": 203,
+  "right_with_text": 203,
+  "simple_right": 120,
+  "limit_cases": 6,
+  "limit_named": 6,
+  "by_part": {
+   "Initial processing": [
+    16,
+    13,
+    16
+   ],
+   "Record lookup": [
+    7,
+    7,
+    7
+   ],
+   "Selecting records": [
+    10,
+    10,
+    10
+   ],
+   "Record evaluation": [
+    12,
+    8,
+    12
+   ],
+   "ALL mechanism syntax": [
+    5,
+    3,
+    5
+   ],
+   "PTR mechanism syntax": [
+    8,
+    2,
+    8
+   ],
+   "A mechanism syntax": [
+    29,
+    17,
+    29
+   ],
+   "Include mechanism semantics and syntax": [
+    9,
+    3,
+    9
+   ],
+   "MX mechanism syntax": [
+    21,
+    12,
+    21
+   ],
+   "EXISTS mechanism syntax": [
+    7,
+    1,
+    7
+   ],
+   "IP4 mechanism syntax": [
+    9,
+    6,
+    9
+   ],
+   "IP6 mechanism syntax": [
+    9,
+    6,
+    9
+   ],
+   "Semantics of exp and other modifiers": [
+    24,
+    13,
+    24
+   ],
+   "Macro expansion rules": [
+    24,
+    12,
+    24
+   ],
+   "Processing limits": [
+    11,
+    6,
+    11
+   ],
+   "Test cases from implementation bugs": [
+    2,
+    1,
+    2
+   ]
+  }
+ }
+}
