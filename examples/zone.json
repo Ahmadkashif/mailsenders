@@ -1,0 +1,77 @@
+{
+ "zone": {
+  "example.com": {
+   "TXT": [
+    "v=spf1 a mx include:_spf.office.example.net include:letters.example.net include:survey.example.net include:helpdesk.example.net include:invoices.example.net -all",
+    "site-check=made-up"
+   ],
+   "A": [
+    "192.0.2.10"
+   ],
+   "MX": [
+    "mx1.example.com",
+    "mx2.example.com"
+   ]
+  },
+  "mx1.example.com": {
+   "A": [
+    "192.0.2.25"
+   ]
+  },
+  "mx2.example.com": {
+   "A": [
+    "192.0.2.26"
+   ]
+  },
+  "_spf.office.example.net": {
+   "TXT": [
+    "v=spf1 include:_a.office.example.net include:_b.office.example.net -all"
+   ]
+  },
+  "_a.office.example.net": {
+   "TXT": [
+    "v=spf1 ip4:198.51.100.0/27 -all"
+   ]
+  },
+  "_b.office.example.net": {
+   "TXT": [
+    "v=spf1 ip4:198.51.100.32/27 -all"
+   ]
+  },
+  "letters.example.net": {
+   "TXT": [
+    "v=spf1 ip4:198.51.100.64/27 -all"
+   ]
+  },
+  "survey.example.net": {
+   "TXT": [
+    "v=spf1 include:_east.survey.example.net a:out.survey.example.net -all"
+   ]
+  },
+  "_east.survey.example.net": {
+   "TXT": [
+    "v=spf1 ip4:198.51.100.96/27 -all"
+   ]
+  },
+  "out.survey.example.net": {
+   "A": [
+    "198.51.100.130"
+   ]
+  },
+  "helpdesk.example.net": {
+   "TXT": [
+    "v=spf1 include:_pool.helpdesk.example.net -all"
+   ]
+  },
+  "_pool.helpdesk.example.net": {
+   "TXT": [
+    "v=spf1 ip4:203.0.113.0/27 -all"
+   ]
+  },
+  "invoices.example.net": {
+   "TXT": [
+    "v=spf1 ip4:203.0.113.64/27 -all"
+   ]
+  }
+ }
+}
